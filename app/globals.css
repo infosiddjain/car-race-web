@@ -1,22 +1,22 @@
 @import "tailwindcss";
 
-/* Same palette as the game (CarRaceGame/src/theme.ts). */
+/* Same palette as the game (car-race-game/src/theme.ts). */
 @theme {
-  --color-bg: #0a0c10;
-  --color-bg-alt: #11141a;
-  --color-surface: #151922;
-  --color-line: rgb(255 255 255 / 0.08);
-  --color-ink: #f5f7fa;
-  --color-dim: #8b93a7;
-  --color-primary: #ff5a1f;
-  --color-primary-hover: #ff7341;
-  --color-accent: #3b9eff;
-  --color-gold: #ffc233;
-  --color-success: #2ed47a;
-  --color-secondary: #8b7cff;
+  --color-bg: #06080f;
+  --color-bg-alt: #0b0f1a;
+  --color-surface: #111624;
+  --color-line: rgb(148 163 184 / 0.18);
+  --color-ink: #f8fafc;
+  --color-dim: #a3b1c6;
+  --color-primary: #d62f3d;
+  --color-primary-hover: #c12634;
+  --color-primary-text: #ff6b76;
+  --color-accent: #38bdf8;
+  --color-gold: #f5b83d;
+  --color-success: #22c55e;
 
-  --font-sans: var(--font-geist-sans), ui-sans-serif, system-ui, sans-serif;
-  --font-mono: var(--font-geist-mono), ui-monospace, monospace;
+  --font-sans: var(--font-barlow), ui-sans-serif, system-ui, sans-serif;
+  --font-display: var(--font-barlow-condensed), var(--font-barlow), sans-serif;
 }
 
 html {
@@ -31,7 +31,20 @@ body {
 }
 
 ::selection {
-  background: rgb(255 90 31 / 0.35);
+  background: rgb(214 47 61 / 0.45);
+}
+
+/* Headings use the same condensed italic as the game's titles. */
+h1, h2 {
+  font-family: var(--font-display);
+  font-style: italic;
+  font-weight: 800;
+  letter-spacing: 0;
+}
+
+:focus-visible {
+  outline: 2px solid var(--color-gold);
+  outline-offset: 3px;
 }
 
 /* Faint grid behind the hero. */
@@ -43,25 +56,22 @@ body {
   mask-image: radial-gradient(ellipse at 50% 30%, black 30%, transparent 75%);
 }
 
-/* Scrolling lane dashes inside the phone mockup. */
-@keyframes lane {
-  from { transform: translateY(-64px); }
-  to { transform: translateY(0); }
-}
-.lane-dashes {
-  background: repeating-linear-gradient(to bottom, rgb(255 255 255 / 0.5) 0 28px, transparent 28px 64px);
-  animation: lane 0.5s linear infinite;
-}
-
 @keyframes floaty {
   0%, 100% { transform: translateY(0); }
   50% { transform: translateY(-6px); }
 }
 .floaty {
-  animation: floaty 1.6s ease-in-out infinite;
+  animation: floaty 5s ease-in-out infinite;
+}
+
+@keyframes toast-in {
+  from { opacity: 0; transform: translateY(16px); }
+}
+.toast {
+  animation: toast-in 0.28s cubic-bezier(0.2, 0.8, 0.2, 1);
 }
 
 @media (prefers-reduced-motion: reduce) {
   html { scroll-behavior: auto; }
-  .lane-dashes, .floaty { animation: none; }
+  .floaty, .toast { animation: none; }
 }

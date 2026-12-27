@@ -8,8 +8,8 @@ export function Logo() {
           <path d="M13 2 4 14h6l-1 8 9-12h-6l1-8Z" />
         </svg>
       </span>
-      <span className="text-[15px] font-black italic tracking-wider">
-        NITRO <span className="text-primary">RUSH</span>
+      <span className="font-display text-xl font-extrabold italic">
+        NITRO <span className="text-primary-text">RUSH</span>
       </span>
     </Link>
   );
