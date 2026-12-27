@@ -1,10 +1,10 @@
 /** Site-wide info. Keep in sync with car-race-game/src/config.ts. */
 export const site = {
   name: "Nitro Rush",
+  url: "https://car-race-web.vercel.app",
   tagline: "Offline highway racing",
   description:
     "Nitro Rush is a small offline racing game for Android. Weave through real highway traffic, beat AI rivals and drive a new road every day. No internet, no ads, no account.",
-  version: "1.1.0",
   supportEmail: "siddharthgauri.apps@outlook.com",
   developer: "Siddharth Gauri",
   privacyLastUpdated: "27 December 2026",

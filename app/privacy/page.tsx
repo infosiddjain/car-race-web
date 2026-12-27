@@ -7,7 +7,7 @@ export const metadata: Metadata = {
   description: `How ${site.name} handles your data: no account, no ads, no tracking.`,
 };
 
-// Same wording as the in-app policy (car-race-game/src/screens/PrivacyScreen.tsx).
+// The game opens this page from Options > Privacy policy.
 const sections: { title: string; body: React.ReactNode }[] = [
   {
     title: "Summary",
@@ -35,7 +35,7 @@ const sections: { title: string; body: React.ReactNode }[] = [
   },
   {
     title: "Changes to this policy",
-    body: 'If this policy changes, the updated version will be published in the app and on this page with a new "Last updated" date.',
+    body: 'If this policy changes, the updated version will be published on this page with a new "Last updated" date.',
   },
   {
     title: "Contact",

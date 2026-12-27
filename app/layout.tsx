@@ -20,6 +20,7 @@ const barlowCondensed = Barlow_Condensed({
 });
 
 export const metadata: Metadata = {
+  metadataBase: new URL(site.url),
   title: {
     default: `${site.name}: Offline Racing Game`,
     template: `%s · ${site.name}`,

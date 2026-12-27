@@ -13,7 +13,8 @@ export function SiteFooter() {
           <p className="mt-4 max-w-xs text-sm leading-6 text-dim">
             A small offline racing game for Android. No ads, no tracking.
           </p>
-          <div className="mt-6">
+          <h3 className="mt-7 mb-3 text-xs font-semibold uppercase tracking-widest text-dim">Follow us</h3>
+          <div>
             <SocialLinks />
           </div>
         </div>
@@ -43,7 +44,6 @@ export function SiteFooter() {
       <div className="border-t border-line">
         <div className="mx-auto flex max-w-6xl flex-col gap-2 px-5 py-6 text-xs text-dim sm:flex-row sm:justify-between">
           <p>© {year} {site.name}. Developed by {site.developer}.</p>
-          <p>{site.name} v{site.version}</p>
         </div>
       </div>
     </footer>

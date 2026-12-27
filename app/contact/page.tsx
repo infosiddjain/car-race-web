@@ -35,7 +35,7 @@ export default function ContactPage() {
           <div className="rounded-2xl border border-line bg-surface p-6">
             <h2 className="font-bold">Before you write</h2>
             <ul className="mt-3 list-disc space-y-2 pl-4 text-sm text-dim">
-              <li>For bugs, include your phone model and app version (shown in Options).</li>
+              <li>For bugs, include your phone model and what happened.</li>
               <li>Quick answers are in the{" "}
                 <Link href="/#faq" className="text-ink underline-offset-4 hover:underline">
                   FAQ
